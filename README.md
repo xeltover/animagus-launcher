@@ -33,7 +33,7 @@ La primera vez se descargan los mods del servidor. El juego puede reiniciarse so
 SHA-256 de `AnimagusLauncher.exe`:
 
 ```
-3e3f87df526b74180dd34fe83b01ff7aca8e257db209a3922afdc46a039828d0
+d4a359d9e24e1f4936d87fd3407c08b6785a5e884429b04dc4c6bf20fe6a49ae
 ```
 
 ---
