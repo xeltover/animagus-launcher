@@ -7,7 +7,7 @@ Launcher para entrar al servidor de Hogwarts Legacy **Animagus Legacy** (ArcaneM
 ## Qué necesitas
 
 - Windows 10 u 11 de 64 bits.
-- Hogwarts Legacy instalado (Steam o Epic).
+- Hogwarts Legacy instalado (Steam o Epic) y actualizado.
 - 1,6 GB libres para instalar ArcaneMP.
 - La contraseña del servidor, si la pide. Se consigue en [nuestro Discord](https://discord.gg/zKmewJ5cW4).
 
@@ -17,6 +17,8 @@ Launcher para entrar al servidor de Hogwarts Legacy **Animagus Legacy** (ArcaneM
 2. El launcher busca tu juego. Si no lo encuentra, elige la carpeta en **Ajustes > Carpeta del juego**.
 3. Pulsa **INSTALAR**. Descarga e instala la última versión de ArcaneMP desde sus servidores oficiales (unos 450 MB). Solo se hace una vez.
 4. Escribe la contraseña y pulsa **JUGAR**.
+
+Cuando salga una versión nueva, el launcher te avisa y se actualiza con un clic.
 
 La primera vez se descargan los mods del servidor. El juego puede reiniciarse solo una vez: es normal.
 
@@ -31,10 +33,10 @@ La primera vez se descargan los mods del servidor. El juego puede reiniciarse so
 - **No descarga ArcaneMP:** baja el ZIP más reciente del canal `#releases` de su [Discord oficial](https://discord.gg/C2rNGufVcF) y elígelo en **Ajustes > Archivos de ArcaneMP**.
 - **El servidor sale apagado o no entras:** pregunta en [Discord](https://discord.gg/zKmewJ5cW4).
 
-SHA-256 de `AnimagusLauncher.exe`:
+Versión 1.1.0 · SHA-256 de `AnimagusLauncher.exe`:
 
 ```
-a1b228782cbb1ce9f31f0fafdd562395d90d2fe4ca057a7132852d2e3d6c07af
+5ca07c56da6f57691f6060f1fc61499664f3d226a516bf00e6c9f44ebe53a2f2
 ```
 
 ---
