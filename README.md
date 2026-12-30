@@ -30,13 +30,14 @@ La primera vez se descargan los mods del servidor. El juego puede reiniciarse so
 ## Si algo falla
 
 - **Windows avisa de una aplicación desconocida:** el launcher no está firmado. Descárgalo solo desde aquí y comprueba el archivo con la suma de abajo.
+- **«El Control Inteligente de Aplicaciones bloqueó esta aplicación»:** no desactives la protección. Descarga [ArcaneMP oficial](https://api.mafiahub.dev/mods/hogwarts-mp/releases/latest/download), descomprímelo, abre `ArcaneMPLauncher.exe` y conéctate a `141.94.99.131:27015`.
 - **No descarga ArcaneMP:** baja el ZIP más reciente del canal `#releases` de su [Discord oficial](https://discord.gg/C2rNGufVcF) y elígelo en **Ajustes > Archivos de ArcaneMP**.
 - **El servidor sale apagado o no entras:** pregunta en [Discord](https://discord.gg/zKmewJ5cW4).
 
-Versión 1.1.0 · SHA-256 de `AnimagusLauncher.exe`:
+Versión 1.1.1 · SHA-256 de `AnimagusLauncher.exe`:
 
 ```
-5ca07c56da6f57691f6060f1fc61499664f3d226a516bf00e6c9f44ebe53a2f2
+7a97277d80635ddcb2c9cbb0f1f273c56c4f8ffe57e36b329bb52dd76e6802b4
 ```
 
 ---
