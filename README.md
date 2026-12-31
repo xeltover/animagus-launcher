@@ -4,6 +4,8 @@ Launcher para entrar al servidor de Hogwarts Legacy **Animagus Legacy** (ArcaneM
 
 **[Descargar AnimagusLauncher.exe](../../raw/main/AnimagusLauncher.exe)**
 
+> Es seguro. Como es nuevo y no está firmado, puede que Windows muestre un aviso azul la primera vez: pulsa **Más información** y luego **Ejecutar de todos modos**. Solo pasa una vez. Más abajo tienes el detalle y la suma para comprobar el archivo.
+
 ## Qué necesitas
 
 - Windows 10 u 11 de 64 bits.
@@ -29,8 +31,9 @@ La primera vez se descargan los mods del servidor. El juego puede reiniciarse so
 
 ## Si algo falla
 
-- **Windows avisa de una aplicación desconocida:** el launcher no está firmado. Descárgalo solo desde aquí y comprueba el archivo con la suma de abajo.
-- **«El Control Inteligente de Aplicaciones bloqueó esta aplicación»:** no desactives la protección. Descarga [ArcaneMP oficial](https://api.mafiahub.dev/mods/hogwarts-mp/releases/latest/download), descomprímelo, abre `ArcaneMPLauncher.exe` y conéctate a `141.94.99.131:27015`.
+- **«Windows protegió tu PC» (aviso azul):** no es un bloqueo, es un simple aviso porque el launcher es nuevo. Pulsa **Más información** y luego **Ejecutar de todos modos**. Solo la primera vez. Descárgalo siempre desde aquí y, si quieres, comprueba el archivo con la suma de abajo.
+- **El antivirus lo borra o lo pone en cuarentena:** es un falso positivo por no estar firmado. Permítelo o añádelo a las excepciones de tu antivirus, o descárgalo de nuevo desde aquí.
+- **«El Control Inteligente de Aplicaciones bloqueó esta aplicación»:** este sí bloquea de verdad, pero es poco común (solo en algunos Windows 11). **No desactives la protección.** Descarga [ArcaneMP oficial](https://api.mafiahub.dev/mods/hogwarts-mp/releases/latest/download), descomprímelo, abre `ArcaneMPLauncher.exe` y conéctate a `141.94.99.131:27015`.
 - **No descarga ArcaneMP:** baja el ZIP más reciente del canal `#releases` de su [Discord oficial](https://discord.gg/C2rNGufVcF) y elígelo en **Ajustes > Archivos de ArcaneMP**.
 - **El servidor sale apagado o no entras:** pregunta en [Discord](https://discord.gg/zKmewJ5cW4).
 
