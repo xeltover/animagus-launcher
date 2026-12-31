@@ -2,7 +2,7 @@
 
 Launcher para entrar al servidor de Hogwarts Legacy **Animagus Legacy** (ArcaneMP).
 
-**[Descargar AnimagusLauncher.exe](../../raw/main/AnimagusLauncher.exe)**
+**[Descargar AnimagusLauncher.zip](../../raw/main/AnimagusLauncher.zip)**
 
 > Es seguro. Como es nuevo y no está firmado, puede que Windows muestre un aviso azul la primera vez: pulsa **Más información** y luego **Ejecutar de todos modos**. Solo pasa una vez. Más abajo tienes el detalle y la suma para comprobar el archivo.
 
@@ -15,7 +15,7 @@ Launcher para entrar al servidor de Hogwarts Legacy **Animagus Legacy** (ArcaneM
 
 ## Cómo entrar
 
-1. Descarga `AnimagusLauncher.exe` y ábrelo. No hay que instalarlo.
+1. Descarga `AnimagusLauncher.zip`, descomprímelo y abre `AnimagusLauncher.exe`. No hay que instalarlo.
 2. El launcher busca tu juego. Si no lo encuentra, elige la carpeta en **Ajustes > Carpeta del juego**.
 3. Pulsa **INSTALAR**. Descarga e instala la última versión de ArcaneMP desde sus servidores oficiales (unos 450 MB). Solo se hace una vez.
 4. Escribe la contraseña y pulsa **JUGAR**.
