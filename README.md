@@ -37,10 +37,10 @@ La primera vez se descargan los mods del servidor. El juego puede reiniciarse so
 - **No descarga ArcaneMP:** baja el ZIP más reciente del canal `#releases` de su [Discord oficial](https://discord.gg/C2rNGufVcF) y elígelo en **Ajustes > Archivos de ArcaneMP**.
 - **El servidor sale apagado o no entras:** pregunta en [Discord](https://discord.gg/zKmewJ5cW4).
 
-Versión 1.1.1 · SHA-256 de `AnimagusLauncher.exe`:
+Versión 1.2.0 · SHA-256 de `AnimagusLauncher.exe`:
 
 ```
-7a97277d80635ddcb2c9cbb0f1f273c56c4f8ffe57e36b329bb52dd76e6802b4
+c6886aeec76582d32468f3f82e2f5b588b75e106bf1c86afa70c470f870a8b6d
 ```
 
 ---
