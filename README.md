@@ -1,6 +1,6 @@
-# Animagus Legacy · Launcher
+# Animals Academy · Launcher
 
-Launcher para entrar al servidor de Hogwarts Legacy **Animagus Legacy** (ArcaneMP).
+Launcher para entrar al servidor de Hogwarts Legacy **Animals Academy** (ArcaneMP).
 
 **[Descargar AnimagusLauncher.zip](../../raw/main/AnimagusLauncher.zip)**
 
@@ -37,10 +37,10 @@ La primera vez se descargan los mods del servidor. El juego puede reiniciarse so
 - **No descarga ArcaneMP:** baja el ZIP más reciente del canal `#releases` de su [Discord oficial](https://discord.gg/C2rNGufVcF) y elígelo en **Ajustes > Archivos de ArcaneMP**.
 - **El servidor sale apagado o no entras:** pregunta en [Discord](https://discord.gg/zKmewJ5cW4).
 
-Versión 1.2.0 · SHA-256 de `AnimagusLauncher.exe`:
+Versión 1.2.1 · SHA-256 de `AnimagusLauncher.exe`:
 
 ```
-c6886aeec76582d32468f3f82e2f5b588b75e106bf1c86afa70c470f870a8b6d
+5e6f69a618b6bdeb2f84566a26e5296aabc38438f20fd83db79456b65e9fa205
 ```
 
 ---
